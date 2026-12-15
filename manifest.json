@@ -1,0 +1,878 @@
+{
+ "Race": {
+  "Human": "gifs/race/human.gif",
+  "Kitsune": "gifs/race/kitsune.gif",
+  "Pixie": "gifs/race/pixie.gif",
+  "Devil": "gifs/race/devil.gif",
+  "Witch / Warlock": "gifs/race/witch-warlock.gif",
+  "Angel": "gifs/race/angel.gif",
+  "Hollow": "gifs/race/hollow.gif",
+  "Half-Demon": "gifs/race/half-demon.gif",
+  "Fae": "gifs/race/fae.gif",
+  "Vampire": "gifs/race/vampire.gif",
+  "Ghost": "gifs/race/ghost.gif",
+  "Veilkeeper": "gifs/race/veilkeeper.gif",
+  "Half-Angel": "gifs/race/half-angel.gif",
+  "Reincarnated": "gifs/race/reincarnated.gif",
+  "Elemental": "gifs/race/elemental.gif",
+  "Demi-god": "gifs/race/demi-god.gif",
+  "Living Doll": "gifs/race/living-doll.gif",
+  "Mythical Beast": "gifs/race/mythical-beast.gif",
+  "Pantheon God": "gifs/race/pantheon-god.gif",
+  "Dhampir": "gifs/race/dhampir.gif",
+  "Werewolf": "gifs/race/werewolf.gif",
+  "Demon": "gifs/race/demon.gif"
+ },
+ "Human - Magic Path": {
+  "No Magic": "gifs/human/magic-path/no-magic.gif",
+  "Artifact": "gifs/human/magic-path/artifact.gif",
+  "Pact": "gifs/human/magic-path/pact.gif",
+  "Bloodline": "gifs/human/magic-path/bloodline.gif",
+  "Soul Magic": "gifs/human/magic-path/soul-magic.gif"
+ },
+ "Human - Training": {
+  "Civilian": "gifs/human/training/civilian.gif",
+  "Trained": "gifs/human/training/trained.gif",
+  "Elite": "gifs/human/training/elite.gif",
+  "Peak Human": "gifs/human/training/peak-human.gif"
+ },
+ "Human - Hollow Risk": {
+  "Stable": "gifs/human/hollow-risk/stable.gif",
+  "Cracking": "gifs/human/hollow-risk/cracking.gif",
+  "On the Edge": "gifs/human/hollow-risk/on-the-edge.gif"
+ },
+ "Witch Warlock - Coven": {
+  "Solitary": "gifs/witch-warlock/coven/solitary.gif",
+  "Coven Born": "gifs/witch-warlock/coven/coven-born.gif",
+  "Ancient Coven": "gifs/witch-warlock/coven/ancient-coven.gif"
+ },
+ "Witch Warlock - Element": {
+  "Fire": "gifs/witch-warlock/element/fire.gif",
+  "Water": "gifs/witch-warlock/element/water.gif",
+  "Earth": "gifs/witch-warlock/element/earth.gif",
+  "Wind": "gifs/witch-warlock/element/wind.gif",
+  "Dark": "gifs/witch-warlock/element/dark.gif",
+  "Light": "gifs/witch-warlock/element/light.gif"
+ },
+ "Witch Warlock - Specialty": {
+  "Invocation": "gifs/witch-warlock/specialty/invocation.gif",
+  "Warding": "gifs/witch-warlock/specialty/warding.gif",
+  "Restoration": "gifs/witch-warlock/specialty/restoration.gif",
+  "Curse": "gifs/witch-warlock/specialty/curse.gif",
+  "Transmutation": "gifs/witch-warlock/specialty/transmutation.gif"
+ },
+ "Witch Warlock - Age": {
+  "Young": "gifs/witch-warlock/age/young.gif",
+  "100+ years": "gifs/witch-warlock/age/100plus-years.gif",
+  "300+ years": "gifs/witch-warlock/age/300plus-years.gif",
+  "500+ years": "gifs/witch-warlock/age/500plus-years.gif"
+ },
+ "Vampire - Class": {
+  "Ghoul": "gifs/vampire/class/ghoul.gif",
+  "Lesser": "gifs/vampire/class/lesser.gif",
+  "Alpha": "gifs/vampire/class/alpha.gif",
+  "Pureblood": "gifs/vampire/class/pureblood.gif"
+ },
+ "Vampire - Feeding": {
+  "Animals": "gifs/vampire/feeding/animals.gif",
+  "Humans": "gifs/vampire/feeding/humans.gif",
+  "Supernaturals": "gifs/vampire/feeding/supernaturals.gif"
+ },
+ "Vampire - Body Count": {
+  "0": "gifs/vampire/body-count/0.gif",
+  "10+": "gifs/vampire/body-count/10plus.gif",
+  "50+": "gifs/vampire/body-count/50plus.gif",
+  "1000+": "gifs/vampire/body-count/1000plus.gif",
+  "5000+": "gifs/vampire/body-count/5000plus.gif",
+  "10000+": "gifs/vampire/body-count/10000plus.gif",
+  "100000+": "gifs/vampire/body-count/100000plus.gif"
+ },
+ "Vampire - Gift": {
+  "Hypnosis": "gifs/vampire/gift/hypnosis.gif",
+  "Mirror Shifting": "gifs/vampire/gift/mirror-shifting.gif",
+  "Mist Form": "gifs/vampire/gift/mist-form.gif",
+  "Blood Alchemy": "gifs/vampire/gift/blood-alchemy.gif",
+  "Vampire Form": "gifs/vampire/gift/vampire-form.gif",
+  "Soul Absorption": "gifs/vampire/gift/soul-absorption.gif"
+ },
+ "Dhampir - Vampire Blood": {
+  "10%": "gifs/dhampir/vampire-blood/10pct.gif",
+  "25%": "gifs/dhampir/vampire-blood/25pct.gif",
+  "50%": "gifs/dhampir/vampire-blood/50pct.gif",
+  "75%": "gifs/dhampir/vampire-blood/75pct.gif"
+ },
+ "Dhampir - Thirst": {
+  "None": "gifs/dhampir/thirst/none.gif",
+  "Occasional": "gifs/dhampir/thirst/occasional.gif",
+  "Constant": "gifs/dhampir/thirst/constant.gif"
+ },
+ "Dhampir - Gift": {
+  "Enhanced Senses": "gifs/dhampir/gift/enhanced-senses.gif",
+  "Night Vision": "gifs/dhampir/gift/night-vision.gif",
+  "Vampire Strength": "gifs/dhampir/gift/vampire-strength.gif",
+  "Blood Sense": "gifs/dhampir/gift/blood-sense.gif"
+ },
+ "Werewolf - Rank": {
+  "Lone Wolf": "gifs/werewolf/rank/lone-wolf.gif",
+  "Pack Member": "gifs/werewolf/rank/pack-member.gif",
+  "Beta": "gifs/werewolf/rank/beta.gif",
+  "Alpha": "gifs/werewolf/rank/alpha.gif"
+ },
+ "Werewolf - Control": {
+  "Full Moon Only": "gifs/werewolf/control/full-moon-only.gif",
+  "Emotional": "gifs/werewolf/control/emotional.gif",
+  "Controlled": "gifs/werewolf/control/controlled.gif",
+  "Partial Shift": "gifs/werewolf/control/partial-shift.gif"
+ },
+ "Demon - Kind": {
+  "Lesser Demon": "gifs/demon/kind/lesser-demon.gif",
+  "Succubus / Incubus": "gifs/demon/kind/succubus-incubus.gif",
+  "Greater Demon": "gifs/demon/kind/greater-demon.gif",
+  "Archdemon": "gifs/demon/kind/archdemon.gif"
+ },
+ "Demon - Demonic Power": {
+  "Shadow Blend": "gifs/demon/demonic-power/shadow-blend.gif",
+  "Dark Healing": "gifs/demon/demonic-power/dark-healing.gif",
+  "Cursed Touch": "gifs/demon/demonic-power/cursed-touch.gif",
+  "Hellish Flame": "gifs/demon/demonic-power/hellish-flame.gif",
+  "Corruption Aura": "gifs/demon/demonic-power/corruption-aura.gif",
+  "Demonic Possession": "gifs/demon/demonic-power/demonic-possession.gif",
+  "Hellgate Opening": "gifs/demon/demonic-power/hellgate-opening.gif",
+  "Pact Making": "gifs/demon/demonic-power/pact-making.gif",
+  "Soul Harvest": "gifs/demon/demonic-power/soul-harvest.gif",
+  "Darkness Manipulation": "gifs/demon/demonic-power/darkness-manipulation.gif",
+  "Abyssal Chains": "gifs/demon/demonic-power/abyssal-chains.gif",
+  "Reality Corruption": "gifs/demon/demonic-power/reality-corruption.gif"
+ },
+ "Devil - Sin": {
+  "Wrath": "gifs/devil/sin/wrath.gif",
+  "Pride": "gifs/devil/sin/pride.gif",
+  "Gluttony": "gifs/devil/sin/gluttony.gif",
+  "Sloth": "gifs/devil/sin/sloth.gif",
+  "Greed": "gifs/devil/sin/greed.gif",
+  "Envy": "gifs/devil/sin/envy.gif",
+  "Lust": "gifs/devil/sin/lust.gif"
+ },
+ "Half-Demon - Demonic Parent": {
+  "Lesser Demon": "gifs/half-demon/demonic-parent/lesser-demon.gif",
+  "Succubus / Incubus": "gifs/half-demon/demonic-parent/succubus-incubus.gif",
+  "Greater Demon": "gifs/half-demon/demonic-parent/greater-demon.gif",
+  "Archdemon": "gifs/half-demon/demonic-parent/archdemon.gif"
+ },
+ "Half-Demon - Inherited Sin": {
+  "Wrath": "gifs/half-demon/inherited-sin/wrath.gif",
+  "Pride": "gifs/half-demon/inherited-sin/pride.gif",
+  "Gluttony": "gifs/half-demon/inherited-sin/gluttony.gif",
+  "Sloth": "gifs/half-demon/inherited-sin/sloth.gif",
+  "Greed": "gifs/half-demon/inherited-sin/greed.gif",
+  "Envy": "gifs/half-demon/inherited-sin/envy.gif",
+  "Lust": "gifs/half-demon/inherited-sin/lust.gif"
+ },
+ "Half-Demon - Manifestation": {
+  "Hidden": "gifs/half-demon/manifestation/hidden.gif",
+  "Eyes": "gifs/half-demon/manifestation/eyes.gif",
+  "Horns": "gifs/half-demon/manifestation/horns.gif",
+  "Full Demonic Form": "gifs/half-demon/manifestation/full-demonic-form.gif"
+ },
+ "Angel - Order": {
+  "Cupid": "gifs/angel/order/cupid.gif",
+  "Messenger": "gifs/angel/order/messenger.gif",
+  "Valkyrie": "gifs/angel/order/valkyrie.gif",
+  "Archangel": "gifs/angel/order/archangel.gif"
+ },
+ "Angel - Status": {
+  "Wandering": "gifs/angel/status/wandering.gif",
+  "Exiled": "gifs/angel/status/exiled.gif",
+  "Fallen": "gifs/angel/status/fallen.gif"
+ },
+ "Angel - Angelic Ability": {
+  "Healing Touch": "gifs/angel/angelic-ability/healing-touch.gif",
+  "Voice of Command": "gifs/angel/angelic-ability/voice-of-command.gif",
+  "Resurrection": "gifs/angel/angelic-ability/resurrection.gif",
+  "Celestial Portal": "gifs/angel/angelic-ability/celestial-portal.gif",
+  "Sacred Fire": "gifs/angel/angelic-ability/sacred-fire.gif",
+  "Celestial Storm": "gifs/angel/angelic-ability/celestial-storm.gif",
+  "Light Manipulation": "gifs/angel/angelic-ability/light-manipulation.gif",
+  "Chrono Grace": "gifs/angel/angelic-ability/chrono-grace.gif",
+  "Reality Wave": "gifs/angel/angelic-ability/reality-wave.gif"
+ },
+ "Half-Angel - Angelic Parent": {
+  "Cupid": "gifs/half-angel/angelic-parent/cupid.gif",
+  "Messenger": "gifs/half-angel/angelic-parent/messenger.gif",
+  "Valkyrie": "gifs/half-angel/angelic-parent/valkyrie.gif",
+  "Archangel": "gifs/half-angel/angelic-parent/archangel.gif"
+ },
+ "Half-Angel - Wings": {
+  "None": "gifs/half-angel/wings/none.gif",
+  "Hidden": "gifs/half-angel/wings/hidden.gif",
+  "Small": "gifs/half-angel/wings/small.gif",
+  "Full": "gifs/half-angel/wings/full.gif"
+ },
+ "Half-Angel - Light Gift": {
+  "Healing Touch": "gifs/half-angel/light-gift/healing-touch.gif",
+  "Light Manipulation": "gifs/half-angel/light-gift/light-manipulation.gif",
+  "Purifying Light": "gifs/half-angel/light-gift/purifying-light.gif",
+  "Sacred Fire": "gifs/half-angel/light-gift/sacred-fire.gif"
+ },
+ "Fae - Court": {
+  "Seelie": "gifs/fae/court/seelie.gif",
+  "Unseelie": "gifs/fae/court/unseelie.gif"
+ },
+ "Fae - Origin": {
+  "Tree Born": "gifs/fae/origin/tree-born.gif",
+  "Natural Phenomena": "gifs/fae/origin/natural-phenomena.gif",
+  "Moon Child": "gifs/fae/origin/moon-child.gif",
+  "Celestial Alignment": "gifs/fae/origin/celestial-alignment.gif",
+  "Nature's Wrath": "gifs/fae/origin/nature-s-wrath.gif"
+ },
+ "Pixie - Glamour": {
+  "Minor Illusions": "gifs/pixie/glamour/minor-illusions.gif",
+  "Glamour": "gifs/pixie/glamour/glamour.gif",
+  "Full Disguise": "gifs/pixie/glamour/full-disguise.gif",
+  "Mass Illusion": "gifs/pixie/glamour/mass-illusion.gif"
+ },
+ "Pixie - Fae Powers": {
+  "Healing": "gifs/pixie/fae-powers/healing.gif",
+  "Healing + Shapeshifting": "gifs/pixie/fae-powers/healing-plus-shapeshifting.gif",
+  "Healing + Shapeshifting + Invisibility": "gifs/pixie/fae-powers/healing-plus-shapeshifting-plus-invisibility.gif",
+  "Healing + Shapeshifting + Invisibility + Photokinesis": "gifs/pixie/fae-powers/healing-plus-shapeshifting-plus-invisibility-plus-photokinesis.gif"
+ },
+ "Kitsune - Tails": {
+  "1 Tail": "gifs/kitsune/tails/1-tail.gif",
+  "2 Tails": "gifs/kitsune/tails/2-tails.gif",
+  "3 Tails": "gifs/kitsune/tails/3-tails.gif",
+  "4 Tails": "gifs/kitsune/tails/4-tails.gif",
+  "5 Tails": "gifs/kitsune/tails/5-tails.gif",
+  "6 Tails": "gifs/kitsune/tails/6-tails.gif",
+  "7 Tails": "gifs/kitsune/tails/7-tails.gif",
+  "8 Tails": "gifs/kitsune/tails/8-tails.gif",
+  "9 Tails": "gifs/kitsune/tails/9-tails.gif"
+ },
+ "Kitsune - Kitsune Gift": {
+  "Illusion": "gifs/kitsune/kitsune-gift/illusion.gif",
+  "Shapeshifting": "gifs/kitsune/kitsune-gift/shapeshifting.gif",
+  "Foxfire": "gifs/kitsune/kitsune-gift/foxfire.gif",
+  "Spirit Sight": "gifs/kitsune/kitsune-gift/spirit-sight.gif",
+  "Possession": "gifs/kitsune/kitsune-gift/possession.gif"
+ },
+ "Elemental - Element": {
+  "Fire": "gifs/elemental/element/fire.gif",
+  "Water": "gifs/elemental/element/water.gif",
+  "Earth": "gifs/elemental/element/earth.gif",
+  "Wind": "gifs/elemental/element/wind.gif",
+  "Dark": "gifs/elemental/element/dark.gif",
+  "Light": "gifs/elemental/element/light.gif"
+ },
+ "Elemental - Calamity Level": {
+  "Negligible": "gifs/elemental/calamity-level/negligible.gif",
+  "Minor": "gifs/elemental/calamity-level/minor.gif",
+  "Moderate": "gifs/elemental/calamity-level/moderate.gif",
+  "Significant": "gifs/elemental/calamity-level/significant.gif",
+  "Severe": "gifs/elemental/calamity-level/severe.gif",
+  "Critical": "gifs/elemental/calamity-level/critical.gif",
+  "Apocalyptic": "gifs/elemental/calamity-level/apocalyptic.gif",
+  "Extinction-Level": "gifs/elemental/calamity-level/extinction-level.gif",
+  "Universe-Ending": "gifs/elemental/calamity-level/universe-ending.gif"
+ },
+ "Ghost - Death": {
+  "Natural": "gifs/ghost/death/natural.gif",
+  "Accident": "gifs/ghost/death/accident.gif",
+  "Murdered": "gifs/ghost/death/murdered.gif",
+  "Cursed": "gifs/ghost/death/cursed.gif"
+ },
+ "Ghost - Unfinished Business": {
+  "Revenge": "gifs/ghost/unfinished-business/revenge.gif",
+  "Love": "gifs/ghost/unfinished-business/love.gif",
+  "Protection": "gifs/ghost/unfinished-business/protection.gif",
+  "Truth": "gifs/ghost/unfinished-business/truth.gif",
+  "Lost": "gifs/ghost/unfinished-business/lost.gif"
+ },
+ "Ghost - Haunting Power": {
+  "Cold Spots": "gifs/ghost/haunting-power/cold-spots.gif",
+  "Moving Objects": "gifs/ghost/haunting-power/moving-objects.gif",
+  "Possession": "gifs/ghost/haunting-power/possession.gif",
+  "Full Manifestation": "gifs/ghost/haunting-power/full-manifestation.gif"
+ },
+ "Hollow - Emptiness": {
+  "Fading": "gifs/hollow/emptiness/fading.gif",
+  "Hollowed": "gifs/hollow/emptiness/hollowed.gif",
+  "Void-Touched": "gifs/hollow/emptiness/void-touched.gif"
+ },
+ "Hollow - Hunger": {
+  "Calm": "gifs/hollow/hunger/calm.gif",
+  "Starving": "gifs/hollow/hunger/starving.gif",
+  "Ravenous": "gifs/hollow/hunger/ravenous.gif"
+ },
+ "Living Doll - Material": {
+  "Wax": "gifs/living-doll/material/wax.gif",
+  "Wood": "gifs/living-doll/material/wood.gif",
+  "Cloth": "gifs/living-doll/material/cloth.gif",
+  "Porcelain": "gifs/living-doll/material/porcelain.gif"
+ },
+ "Living Doll - Regeneration": {
+  "0": "gifs/living-doll/regeneration/0.gif",
+  "1": "gifs/living-doll/regeneration/1.gif",
+  "2": "gifs/living-doll/regeneration/2.gif",
+  "3": "gifs/living-doll/regeneration/3.gif",
+  "4": "gifs/living-doll/regeneration/4.gif",
+  "Infinite": "gifs/living-doll/regeneration/infinite.gif"
+ },
+ "Demi-god - Divine Pantheon": {
+  "Greek": "gifs/demi-god/divine-pantheon/greek.gif",
+  "Norse": "gifs/demi-god/divine-pantheon/norse.gif",
+  "Egyptian": "gifs/demi-god/divine-pantheon/egyptian.gif",
+  "Celtic": "gifs/demi-god/divine-pantheon/celtic.gif",
+  "Japanese": "gifs/demi-god/divine-pantheon/japanese.gif",
+  "Mesopotamian": "gifs/demi-god/divine-pantheon/mesopotamian.gif"
+ },
+ "Demi-god - Origin": {
+  "Champion's Blood": "gifs/demi-god/origin/champion-s-blood.gif",
+  "Divine Child": "gifs/demi-god/origin/divine-child.gif",
+  "Chosen One": "gifs/demi-god/origin/chosen-one.gif"
+ },
+ "Pantheon God - Pantheon": {
+  "Greek": "gifs/pantheon-god/pantheon/greek.gif",
+  "Norse": "gifs/pantheon-god/pantheon/norse.gif",
+  "Egyptian": "gifs/pantheon-god/pantheon/egyptian.gif",
+  "Celtic": "gifs/pantheon-god/pantheon/celtic.gif",
+  "Japanese": "gifs/pantheon-god/pantheon/japanese.gif",
+  "Mesopotamian": "gifs/pantheon-god/pantheon/mesopotamian.gif"
+ },
+ "Pantheon God - Domain": {
+  "War": "gifs/pantheon-god/domain/war.gif",
+  "Love": "gifs/pantheon-god/domain/love.gif",
+  "Death": "gifs/pantheon-god/domain/death.gif",
+  "Wind": "gifs/pantheon-god/domain/wind.gif",
+  "Fire": "gifs/pantheon-god/domain/fire.gif",
+  "Water": "gifs/pantheon-god/domain/water.gif",
+  "Thunder": "gifs/pantheon-god/domain/thunder.gif",
+  "Wisdom": "gifs/pantheon-god/domain/wisdom.gif",
+  "Earth": "gifs/pantheon-god/domain/earth.gif",
+  "Mischief": "gifs/pantheon-god/domain/mischief.gif",
+  "Life": "gifs/pantheon-god/domain/life.gif",
+  "Animals": "gifs/pantheon-god/domain/animals.gif",
+  "Chaos": "gifs/pantheon-god/domain/chaos.gif"
+ },
+ "Pantheon God - Believers": {
+  "Forgotten": "gifs/pantheon-god/believers/forgotten.gif",
+  "Cult": "gifs/pantheon-god/believers/cult.gif",
+  "Regional": "gifs/pantheon-god/believers/regional.gif",
+  "Worshipped": "gifs/pantheon-god/believers/worshipped.gif"
+ },
+ "Pantheon God - Divine Power": {
+  "Divine Strength": "gifs/pantheon-god/divine-power/divine-strength.gif",
+  "Light Speed": "gifs/pantheon-god/divine-power/light-speed.gif",
+  "Summoning": "gifs/pantheon-god/divine-power/summoning.gif",
+  "Divine Aura": "gifs/pantheon-god/divine-power/divine-aura.gif",
+  "Weather Control": "gifs/pantheon-god/divine-power/weather-control.gif",
+  "Shapeshifting": "gifs/pantheon-god/divine-power/shapeshifting.gif",
+  "Divine Smite": "gifs/pantheon-god/divine-power/divine-smite.gif"
+ },
+ "Mythical Beast - Beast": {
+  "Nemean Lion": "gifs/mythical-beast/beast/nemean-lion.gif",
+  "Minotaur": "gifs/mythical-beast/beast/minotaur.gif",
+  "Phoenix": "gifs/mythical-beast/beast/phoenix.gif",
+  "Pegasus": "gifs/mythical-beast/beast/pegasus.gif",
+  "Sphinx": "gifs/mythical-beast/beast/sphinx.gif",
+  "Leviathan": "gifs/mythical-beast/beast/leviathan.gif",
+  "Cerberus": "gifs/mythical-beast/beast/cerberus.gif",
+  "Unicorn": "gifs/mythical-beast/beast/unicorn.gif",
+  "Basilisk": "gifs/mythical-beast/beast/basilisk.gif"
+ },
+ "Veilkeeper - Keeper Rank": {
+  "Initiate": "gifs/veilkeeper/keeper-rank/initiate.gif",
+  "Watcher": "gifs/veilkeeper/keeper-rank/watcher.gif",
+  "Warden": "gifs/veilkeeper/keeper-rank/warden.gif",
+  "Sentinel": "gifs/veilkeeper/keeper-rank/sentinel.gif",
+  "Keeper": "gifs/veilkeeper/keeper-rank/keeper.gif",
+  "Veil Captain": "gifs/veilkeeper/keeper-rank/veil-captain.gif",
+  "High Keeper": "gifs/veilkeeper/keeper-rank/high-keeper.gif",
+  "Grand Keeper": "gifs/veilkeeper/keeper-rank/grand-keeper.gif"
+ },
+ "Veilkeeper - Relic Weapon": {
+  "Silverthorn Bow": "gifs/veilkeeper/relic-weapon/silverthorn-bow.gif",
+  "Veilbreaker Maul": "gifs/veilkeeper/relic-weapon/veilbreaker-maul.gif",
+  "Runebound Gauntlet": "gifs/veilkeeper/relic-weapon/runebound-gauntlet.gif",
+  "Hollowbane Hammer": "gifs/veilkeeper/relic-weapon/hollowbane-hammer.gif",
+  "Moonlit Spear": "gifs/veilkeeper/relic-weapon/moonlit-spear.gif",
+  "Tidecaller Glaive": "gifs/veilkeeper/relic-weapon/tidecaller-glaive.gif",
+  "Wardstone Shield": "gifs/veilkeeper/relic-weapon/wardstone-shield.gif",
+  "Riftcleaver Axe": "gifs/veilkeeper/relic-weapon/riftcleaver-axe.gif",
+  "Eclipse Sword": "gifs/veilkeeper/relic-weapon/eclipse-sword.gif",
+  "Soulward Mace": "gifs/veilkeeper/relic-weapon/soulward-mace.gif",
+  "Keeper's Aegis": "gifs/veilkeeper/relic-weapon/keeper-s-aegis.gif",
+  "Soulchain Flail": "gifs/veilkeeper/relic-weapon/soulchain-flail.gif"
+ },
+ "Reincarnated - Past Life": {
+  "Knight": "gifs/reincarnated/past-life/knight.gif",
+  "Witch": "gifs/reincarnated/past-life/witch.gif",
+  "Soldier": "gifs/reincarnated/past-life/soldier.gif",
+  "Noble": "gifs/reincarnated/past-life/noble.gif",
+  "Priest": "gifs/reincarnated/past-life/priest.gif",
+  "Pirate": "gifs/reincarnated/past-life/pirate.gif",
+  "Thief": "gifs/reincarnated/past-life/thief.gif",
+  "Scholar": "gifs/reincarnated/past-life/scholar.gif"
+ },
+ "Reincarnated - Memories": {
+  "Fragments": "gifs/reincarnated/memories/fragments.gif",
+  "Clear": "gifs/reincarnated/memories/clear.gif",
+  "Full": "gifs/reincarnated/memories/full.gif"
+ },
+ "Stats - Strength - Tier 1": {
+  "Weak": "gifs/stats/strength/tier-1/weak.gif",
+  "Average": "gifs/stats/strength/tier-1/average.gif",
+  "Trained": "gifs/stats/strength/tier-1/trained.gif",
+  "Elite": "gifs/stats/strength/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/strength/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/strength/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/strength/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/strength/tier-1/infinite.gif"
+ },
+ "Stats - Strength - Tier 2": {
+  "Weak": "gifs/stats/strength/tier-2/weak.gif",
+  "Average": "gifs/stats/strength/tier-2/average.gif",
+  "Trained": "gifs/stats/strength/tier-2/trained.gif",
+  "Elite": "gifs/stats/strength/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/strength/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/strength/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/strength/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/strength/tier-2/infinite.gif"
+ },
+ "Stats - Strength - Tier 3": {
+  "Weak": "gifs/stats/strength/tier-3/weak.gif",
+  "Average": "gifs/stats/strength/tier-3/average.gif",
+  "Trained": "gifs/stats/strength/tier-3/trained.gif",
+  "Elite": "gifs/stats/strength/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/strength/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/strength/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/strength/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/strength/tier-3/infinite.gif"
+ },
+ "Stats - Strength - Tier 4": {
+  "Weak": "gifs/stats/strength/tier-4/weak.gif",
+  "Average": "gifs/stats/strength/tier-4/average.gif",
+  "Trained": "gifs/stats/strength/tier-4/trained.gif",
+  "Elite": "gifs/stats/strength/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/strength/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/strength/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/strength/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/strength/tier-4/infinite.gif"
+ },
+ "Stats - Strength - Tier 5": {
+  "Weak": "gifs/stats/strength/tier-5/weak.gif",
+  "Average": "gifs/stats/strength/tier-5/average.gif",
+  "Trained": "gifs/stats/strength/tier-5/trained.gif",
+  "Elite": "gifs/stats/strength/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/strength/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/strength/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/strength/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/strength/tier-5/infinite.gif"
+ },
+ "Stats - Speed - Tier 1": {
+  "Weak": "gifs/stats/speed/tier-1/weak.gif",
+  "Average": "gifs/stats/speed/tier-1/average.gif",
+  "Trained": "gifs/stats/speed/tier-1/trained.gif",
+  "Elite": "gifs/stats/speed/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/speed/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/speed/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/speed/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/speed/tier-1/infinite.gif"
+ },
+ "Stats - Speed - Tier 2": {
+  "Weak": "gifs/stats/speed/tier-2/weak.gif",
+  "Average": "gifs/stats/speed/tier-2/average.gif",
+  "Trained": "gifs/stats/speed/tier-2/trained.gif",
+  "Elite": "gifs/stats/speed/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/speed/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/speed/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/speed/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/speed/tier-2/infinite.gif"
+ },
+ "Stats - Speed - Tier 3": {
+  "Weak": "gifs/stats/speed/tier-3/weak.gif",
+  "Average": "gifs/stats/speed/tier-3/average.gif",
+  "Trained": "gifs/stats/speed/tier-3/trained.gif",
+  "Elite": "gifs/stats/speed/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/speed/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/speed/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/speed/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/speed/tier-3/infinite.gif"
+ },
+ "Stats - Speed - Tier 4": {
+  "Weak": "gifs/stats/speed/tier-4/weak.gif",
+  "Average": "gifs/stats/speed/tier-4/average.gif",
+  "Trained": "gifs/stats/speed/tier-4/trained.gif",
+  "Elite": "gifs/stats/speed/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/speed/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/speed/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/speed/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/speed/tier-4/infinite.gif"
+ },
+ "Stats - Speed - Tier 5": {
+  "Weak": "gifs/stats/speed/tier-5/weak.gif",
+  "Average": "gifs/stats/speed/tier-5/average.gif",
+  "Trained": "gifs/stats/speed/tier-5/trained.gif",
+  "Elite": "gifs/stats/speed/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/speed/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/speed/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/speed/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/speed/tier-5/infinite.gif"
+ },
+ "Stats - Durability - Tier 1": {
+  "Weak": "gifs/stats/durability/tier-1/weak.gif",
+  "Average": "gifs/stats/durability/tier-1/average.gif",
+  "Trained": "gifs/stats/durability/tier-1/trained.gif",
+  "Elite": "gifs/stats/durability/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/durability/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/durability/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/durability/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/durability/tier-1/infinite.gif"
+ },
+ "Stats - Durability - Tier 2": {
+  "Weak": "gifs/stats/durability/tier-2/weak.gif",
+  "Average": "gifs/stats/durability/tier-2/average.gif",
+  "Trained": "gifs/stats/durability/tier-2/trained.gif",
+  "Elite": "gifs/stats/durability/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/durability/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/durability/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/durability/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/durability/tier-2/infinite.gif"
+ },
+ "Stats - Durability - Tier 3": {
+  "Weak": "gifs/stats/durability/tier-3/weak.gif",
+  "Average": "gifs/stats/durability/tier-3/average.gif",
+  "Trained": "gifs/stats/durability/tier-3/trained.gif",
+  "Elite": "gifs/stats/durability/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/durability/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/durability/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/durability/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/durability/tier-3/infinite.gif"
+ },
+ "Stats - Durability - Tier 4": {
+  "Weak": "gifs/stats/durability/tier-4/weak.gif",
+  "Average": "gifs/stats/durability/tier-4/average.gif",
+  "Trained": "gifs/stats/durability/tier-4/trained.gif",
+  "Elite": "gifs/stats/durability/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/durability/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/durability/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/durability/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/durability/tier-4/infinite.gif"
+ },
+ "Stats - Durability - Tier 5": {
+  "Weak": "gifs/stats/durability/tier-5/weak.gif",
+  "Average": "gifs/stats/durability/tier-5/average.gif",
+  "Trained": "gifs/stats/durability/tier-5/trained.gif",
+  "Elite": "gifs/stats/durability/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/durability/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/durability/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/durability/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/durability/tier-5/infinite.gif"
+ },
+ "Stats - IQ - Tier 1": {
+  "Weak": "gifs/stats/iq/tier-1/weak.gif",
+  "Average": "gifs/stats/iq/tier-1/average.gif",
+  "Trained": "gifs/stats/iq/tier-1/trained.gif",
+  "Elite": "gifs/stats/iq/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/iq/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/iq/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/iq/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/iq/tier-1/infinite.gif"
+ },
+ "Stats - IQ - Tier 2": {
+  "Weak": "gifs/stats/iq/tier-2/weak.gif",
+  "Average": "gifs/stats/iq/tier-2/average.gif",
+  "Trained": "gifs/stats/iq/tier-2/trained.gif",
+  "Elite": "gifs/stats/iq/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/iq/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/iq/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/iq/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/iq/tier-2/infinite.gif"
+ },
+ "Stats - IQ - Tier 3": {
+  "Weak": "gifs/stats/iq/tier-3/weak.gif",
+  "Average": "gifs/stats/iq/tier-3/average.gif",
+  "Trained": "gifs/stats/iq/tier-3/trained.gif",
+  "Elite": "gifs/stats/iq/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/iq/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/iq/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/iq/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/iq/tier-3/infinite.gif"
+ },
+ "Stats - IQ - Tier 4": {
+  "Weak": "gifs/stats/iq/tier-4/weak.gif",
+  "Average": "gifs/stats/iq/tier-4/average.gif",
+  "Trained": "gifs/stats/iq/tier-4/trained.gif",
+  "Elite": "gifs/stats/iq/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/iq/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/iq/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/iq/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/iq/tier-4/infinite.gif"
+ },
+ "Stats - IQ - Tier 5": {
+  "Weak": "gifs/stats/iq/tier-5/weak.gif",
+  "Average": "gifs/stats/iq/tier-5/average.gif",
+  "Trained": "gifs/stats/iq/tier-5/trained.gif",
+  "Elite": "gifs/stats/iq/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/iq/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/iq/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/iq/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/iq/tier-5/infinite.gif"
+ },
+ "Stats - Fight - Tier 1": {
+  "Weak": "gifs/stats/fight/tier-1/weak.gif",
+  "Average": "gifs/stats/fight/tier-1/average.gif",
+  "Trained": "gifs/stats/fight/tier-1/trained.gif",
+  "Elite": "gifs/stats/fight/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/fight/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/fight/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/fight/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/fight/tier-1/infinite.gif"
+ },
+ "Stats - Fight - Tier 2": {
+  "Weak": "gifs/stats/fight/tier-2/weak.gif",
+  "Average": "gifs/stats/fight/tier-2/average.gif",
+  "Trained": "gifs/stats/fight/tier-2/trained.gif",
+  "Elite": "gifs/stats/fight/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/fight/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/fight/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/fight/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/fight/tier-2/infinite.gif"
+ },
+ "Stats - Fight - Tier 3": {
+  "Weak": "gifs/stats/fight/tier-3/weak.gif",
+  "Average": "gifs/stats/fight/tier-3/average.gif",
+  "Trained": "gifs/stats/fight/tier-3/trained.gif",
+  "Elite": "gifs/stats/fight/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/fight/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/fight/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/fight/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/fight/tier-3/infinite.gif"
+ },
+ "Stats - Fight - Tier 4": {
+  "Weak": "gifs/stats/fight/tier-4/weak.gif",
+  "Average": "gifs/stats/fight/tier-4/average.gif",
+  "Trained": "gifs/stats/fight/tier-4/trained.gif",
+  "Elite": "gifs/stats/fight/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/fight/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/fight/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/fight/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/fight/tier-4/infinite.gif"
+ },
+ "Stats - Fight - Tier 5": {
+  "Weak": "gifs/stats/fight/tier-5/weak.gif",
+  "Average": "gifs/stats/fight/tier-5/average.gif",
+  "Trained": "gifs/stats/fight/tier-5/trained.gif",
+  "Elite": "gifs/stats/fight/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/fight/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/fight/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/fight/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/fight/tier-5/infinite.gif"
+ },
+ "Stats - Weapon Mastery - Tier 1": {
+  "Weak": "gifs/stats/weapon-mastery/tier-1/weak.gif",
+  "Average": "gifs/stats/weapon-mastery/tier-1/average.gif",
+  "Trained": "gifs/stats/weapon-mastery/tier-1/trained.gif",
+  "Elite": "gifs/stats/weapon-mastery/tier-1/elite.gif",
+  "Superhuman": "gifs/stats/weapon-mastery/tier-1/superhuman.gif",
+  "Monstrous": "gifs/stats/weapon-mastery/tier-1/monstrous.gif",
+  "Mythic": "gifs/stats/weapon-mastery/tier-1/mythic.gif",
+  "Infinite": "gifs/stats/weapon-mastery/tier-1/infinite.gif"
+ },
+ "Stats - Weapon Mastery - Tier 2": {
+  "Weak": "gifs/stats/weapon-mastery/tier-2/weak.gif",
+  "Average": "gifs/stats/weapon-mastery/tier-2/average.gif",
+  "Trained": "gifs/stats/weapon-mastery/tier-2/trained.gif",
+  "Elite": "gifs/stats/weapon-mastery/tier-2/elite.gif",
+  "Superhuman": "gifs/stats/weapon-mastery/tier-2/superhuman.gif",
+  "Monstrous": "gifs/stats/weapon-mastery/tier-2/monstrous.gif",
+  "Mythic": "gifs/stats/weapon-mastery/tier-2/mythic.gif",
+  "Infinite": "gifs/stats/weapon-mastery/tier-2/infinite.gif"
+ },
+ "Stats - Weapon Mastery - Tier 3": {
+  "Weak": "gifs/stats/weapon-mastery/tier-3/weak.gif",
+  "Average": "gifs/stats/weapon-mastery/tier-3/average.gif",
+  "Trained": "gifs/stats/weapon-mastery/tier-3/trained.gif",
+  "Elite": "gifs/stats/weapon-mastery/tier-3/elite.gif",
+  "Superhuman": "gifs/stats/weapon-mastery/tier-3/superhuman.gif",
+  "Monstrous": "gifs/stats/weapon-mastery/tier-3/monstrous.gif",
+  "Mythic": "gifs/stats/weapon-mastery/tier-3/mythic.gif",
+  "Infinite": "gifs/stats/weapon-mastery/tier-3/infinite.gif"
+ },
+ "Stats - Weapon Mastery - Tier 4": {
+  "Weak": "gifs/stats/weapon-mastery/tier-4/weak.gif",
+  "Average": "gifs/stats/weapon-mastery/tier-4/average.gif",
+  "Trained": "gifs/stats/weapon-mastery/tier-4/trained.gif",
+  "Elite": "gifs/stats/weapon-mastery/tier-4/elite.gif",
+  "Superhuman": "gifs/stats/weapon-mastery/tier-4/superhuman.gif",
+  "Monstrous": "gifs/stats/weapon-mastery/tier-4/monstrous.gif",
+  "Mythic": "gifs/stats/weapon-mastery/tier-4/mythic.gif",
+  "Infinite": "gifs/stats/weapon-mastery/tier-4/infinite.gif"
+ },
+ "Stats - Weapon Mastery - Tier 5": {
+  "Weak": "gifs/stats/weapon-mastery/tier-5/weak.gif",
+  "Average": "gifs/stats/weapon-mastery/tier-5/average.gif",
+  "Trained": "gifs/stats/weapon-mastery/tier-5/trained.gif",
+  "Elite": "gifs/stats/weapon-mastery/tier-5/elite.gif",
+  "Superhuman": "gifs/stats/weapon-mastery/tier-5/superhuman.gif",
+  "Monstrous": "gifs/stats/weapon-mastery/tier-5/monstrous.gif",
+  "Mythic": "gifs/stats/weapon-mastery/tier-5/mythic.gif",
+  "Infinite": "gifs/stats/weapon-mastery/tier-5/infinite.gif"
+ },
+ "Magic - Tier 1": {
+  "None": "gifs/magic/tier-1/none.gif",
+  "Faint": "gifs/magic/tier-1/faint.gif",
+  "Novice": "gifs/magic/tier-1/novice.gif",
+  "Adept": "gifs/magic/tier-1/adept.gif",
+  "Gifted": "gifs/magic/tier-1/gifted.gif",
+  "Arcane": "gifs/magic/tier-1/arcane.gif",
+  "Ascendant": "gifs/magic/tier-1/ascendant.gif",
+  "Boundless": "gifs/magic/tier-1/boundless.gif"
+ },
+ "Magic - Tier 2": {
+  "None": "gifs/magic/tier-2/none.gif",
+  "Faint": "gifs/magic/tier-2/faint.gif",
+  "Novice": "gifs/magic/tier-2/novice.gif",
+  "Adept": "gifs/magic/tier-2/adept.gif",
+  "Gifted": "gifs/magic/tier-2/gifted.gif",
+  "Arcane": "gifs/magic/tier-2/arcane.gif",
+  "Ascendant": "gifs/magic/tier-2/ascendant.gif",
+  "Boundless": "gifs/magic/tier-2/boundless.gif"
+ },
+ "Magic - Tier 3": {
+  "None": "gifs/magic/tier-3/none.gif",
+  "Faint": "gifs/magic/tier-3/faint.gif",
+  "Novice": "gifs/magic/tier-3/novice.gif",
+  "Adept": "gifs/magic/tier-3/adept.gif",
+  "Gifted": "gifs/magic/tier-3/gifted.gif",
+  "Arcane": "gifs/magic/tier-3/arcane.gif",
+  "Ascendant": "gifs/magic/tier-3/ascendant.gif",
+  "Boundless": "gifs/magic/tier-3/boundless.gif"
+ },
+ "Magic - Tier 4": {
+  "None": "gifs/magic/tier-4/none.gif",
+  "Faint": "gifs/magic/tier-4/faint.gif",
+  "Novice": "gifs/magic/tier-4/novice.gif",
+  "Adept": "gifs/magic/tier-4/adept.gif",
+  "Gifted": "gifs/magic/tier-4/gifted.gif",
+  "Arcane": "gifs/magic/tier-4/arcane.gif",
+  "Ascendant": "gifs/magic/tier-4/ascendant.gif",
+  "Boundless": "gifs/magic/tier-4/boundless.gif"
+ },
+ "Magic - Tier 5": {
+  "None": "gifs/magic/tier-5/none.gif",
+  "Faint": "gifs/magic/tier-5/faint.gif",
+  "Novice": "gifs/magic/tier-5/novice.gif",
+  "Adept": "gifs/magic/tier-5/adept.gif",
+  "Gifted": "gifs/magic/tier-5/gifted.gif",
+  "Arcane": "gifs/magic/tier-5/arcane.gif",
+  "Ascendant": "gifs/magic/tier-5/ascendant.gif",
+  "Boundless": "gifs/magic/tier-5/boundless.gif"
+ },
+ "Weapon": {
+  "Dagger": "gifs/weapon/dagger.gif",
+  "Sword": "gifs/weapon/sword.gif",
+  "Katana": "gifs/weapon/katana.gif",
+  "Axe": "gifs/weapon/axe.gif",
+  "Spear": "gifs/weapon/spear.gif",
+  "Scythe": "gifs/weapon/scythe.gif",
+  "Hammer": "gifs/weapon/hammer.gif",
+  "Whip": "gifs/weapon/whip.gif",
+  "Gauntlets": "gifs/weapon/gauntlets.gif",
+  "Staff": "gifs/weapon/staff.gif",
+  "Bow": "gifs/weapon/bow.gif",
+  "Crossbow": "gifs/weapon/crossbow.gif",
+  "Revolver": "gifs/weapon/revolver.gif",
+  "Shotgun": "gifs/weapon/shotgun.gif",
+  "Chain": "gifs/weapon/chain.gif"
+ },
+ "Quality": {
+  "Rusted": "gifs/quality/rusted.gif",
+  "Common": "gifs/quality/common.gif",
+  "Fine": "gifs/quality/fine.gif",
+  "Masterwork": "gifs/quality/masterwork.gif",
+  "Relic": "gifs/quality/relic.gif",
+  "Legendary": "gifs/quality/legendary.gif"
+ },
+ "Enchantment": {
+  "None": "gifs/enchantment/none.gif",
+  "Fire": "gifs/enchantment/fire.gif",
+  "Water": "gifs/enchantment/water.gif",
+  "Earth": "gifs/enchantment/earth.gif",
+  "Wind": "gifs/enchantment/wind.gif",
+  "Silver": "gifs/enchantment/silver.gif",
+  "Runic": "gifs/enchantment/runic.gif",
+  "Dark": "gifs/enchantment/dark.gif",
+  "Light": "gifs/enchantment/light.gif",
+  "Soulbound": "gifs/enchantment/soulbound.gif",
+  "Hollow-forged": "gifs/enchantment/hollow-forged.gif"
+ },
+ "Enchantment Power": {
+  "Faint": "gifs/enchantment-power/faint.gif",
+  "Minor": "gifs/enchantment-power/minor.gif",
+  "Greater": "gifs/enchantment-power/greater.gif",
+  "Ancient": "gifs/enchantment-power/ancient.gif"
+ },
+ "Power Count": {
+  "0": "gifs/power-count/0.gif",
+  "1": "gifs/power-count/1.gif",
+  "2": "gifs/power-count/2.gif",
+  "3": "gifs/power-count/3.gif"
+ },
+ "Power": {
+  "Healing": "gifs/power/healing.gif",
+  "Enhanced Senses": "gifs/power/enhanced-senses.gif",
+  "Fire Control": "gifs/power/fire-control.gif",
+  "Water Control": "gifs/power/water-control.gif",
+  "Earth Control": "gifs/power/earth-control.gif",
+  "Wind Control": "gifs/power/wind-control.gif",
+  "Telekinesis": "gifs/power/telekinesis.gif",
+  "Invisibility": "gifs/power/invisibility.gif",
+  "Illusion": "gifs/power/illusion.gif",
+  "Shapeshifting": "gifs/power/shapeshifting.gif",
+  "Mind Reading": "gifs/power/mind-reading.gif",
+  "Force Field": "gifs/power/force-field.gif",
+  "Shadow Control": "gifs/power/shadow-control.gif",
+  "Light Control": "gifs/power/light-control.gif",
+  "Blood Control": "gifs/power/blood-control.gif",
+  "Possession": "gifs/power/possession.gif",
+  "Astral Projection": "gifs/power/astral-projection.gif",
+  "Summoning": "gifs/power/summoning.gif",
+  "Veil Sight": "gifs/power/veil-sight.gif",
+  "Curse Weaving": "gifs/power/curse-weaving.gif",
+  "Necromancy": "gifs/power/necromancy.gif",
+  "Gravity Control": "gifs/power/gravity-control.gif",
+  "Power Absorption": "gifs/power/power-absorption.gif"
+ },
+ "Duel": {
+  "-7 red": "gifs/duel/diff-minus7-red.gif",
+  "-7 blue": "gifs/duel/diff-minus7-blue.gif",
+  "-6 red": "gifs/duel/diff-minus6-red.gif",
+  "-6 blue": "gifs/duel/diff-minus6-blue.gif",
+  "-5 red": "gifs/duel/diff-minus5-red.gif",
+  "-5 blue": "gifs/duel/diff-minus5-blue.gif",
+  "-4 red": "gifs/duel/diff-minus4-red.gif",
+  "-4 blue": "gifs/duel/diff-minus4-blue.gif",
+  "-3 red": "gifs/duel/diff-minus3-red.gif",
+  "-3 blue": "gifs/duel/diff-minus3-blue.gif",
+  "-2 red": "gifs/duel/diff-minus2-red.gif",
+  "-2 blue": "gifs/duel/diff-minus2-blue.gif",
+  "-1 red": "gifs/duel/diff-minus1-red.gif",
+  "-1 blue": "gifs/duel/diff-minus1-blue.gif",
+  "0 red": "gifs/duel/diff-0-red.gif",
+  "0 blue": "gifs/duel/diff-0-blue.gif",
+  "+1 red": "gifs/duel/diff-plus1-red.gif",
+  "+1 blue": "gifs/duel/diff-plus1-blue.gif",
+  "+2 red": "gifs/duel/diff-plus2-red.gif",
+  "+2 blue": "gifs/duel/diff-plus2-blue.gif",
+  "+3 red": "gifs/duel/diff-plus3-red.gif",
+  "+3 blue": "gifs/duel/diff-plus3-blue.gif",
+  "+4 red": "gifs/duel/diff-plus4-red.gif",
+  "+4 blue": "gifs/duel/diff-plus4-blue.gif",
+  "+5 red": "gifs/duel/diff-plus5-red.gif",
+  "+5 blue": "gifs/duel/diff-plus5-blue.gif",
+  "+6 red": "gifs/duel/diff-plus6-red.gif",
+  "+6 blue": "gifs/duel/diff-plus6-blue.gif",
+  "+7 red": "gifs/duel/diff-plus7-red.gif",
+  "+7 blue": "gifs/duel/diff-plus7-blue.gif"
+ }
+}
